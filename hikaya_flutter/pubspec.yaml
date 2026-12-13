@@ -1,0 +1,34 @@
+name: hikaya
+description: "HIKAYA - La voix de ta famille, dans toutes les langues, 100% hors ligne."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+  # Base de données locale chiffrée (à activer à l'étape 2 du README)
+  # drift: ^2.18.0
+  # sqlcipher_flutter_libs: ^0.6.0
+  # Enregistrement audio réel (étape 2)
+  # record: ^5.1.0
+  # just_audio: ^0.9.40
+  # Livre de famille PDF local (étape 3)
+  # pdf: ^3.11.0
+  # printing: ^5.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/langues/
